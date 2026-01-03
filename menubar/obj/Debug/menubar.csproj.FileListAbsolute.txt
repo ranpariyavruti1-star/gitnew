@@ -1,0 +1,10 @@
+C:\Users\Student\gitnew\menubar\bin\Debug\menubar.exe.config
+C:\Users\Student\gitnew\menubar\bin\Debug\menubar.exe
+C:\Users\Student\gitnew\menubar\bin\Debug\menubar.pdb
+C:\Users\Student\gitnew\menubar\obj\Debug\menubar.csproj.AssemblyReference.cache
+C:\Users\Student\gitnew\menubar\obj\Debug\menubar.Form1.resources
+C:\Users\Student\gitnew\menubar\obj\Debug\menubar.Properties.Resources.resources
+C:\Users\Student\gitnew\menubar\obj\Debug\menubar.csproj.GenerateResource.cache
+C:\Users\Student\gitnew\menubar\obj\Debug\menubar.csproj.CoreCompileInputs.cache
+C:\Users\Student\gitnew\menubar\obj\Debug\menubar.exe
+C:\Users\Student\gitnew\menubar\obj\Debug\menubar.pdb
